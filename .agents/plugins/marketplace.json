@@ -1,0 +1,5 @@
+{
+  "name": "biznimerik-apps",
+  "interface": { "displayName": "BizNimerik" },
+  "plugins": [{ "name": "bn-kapital", "source": { "source": "local", "path": "./plugins/bn-kapital" }, "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" }, "category": "Productivity" }]
+}

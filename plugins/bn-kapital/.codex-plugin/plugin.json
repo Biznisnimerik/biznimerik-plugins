@@ -1,0 +1,1 @@
+{ "name": "bn-kapital", "version": "1.0.0", "description": "Read your BN Kapital business (clients, loans, savings, payments) and learn how to use the app. Read only.", "author": { "name": "BizNimerik", "url": "https://biznimerik.com" }, "homepage": "https://biznimerik.com", "skills": "./skills/", "mcpServers": "./.mcp.json" }
