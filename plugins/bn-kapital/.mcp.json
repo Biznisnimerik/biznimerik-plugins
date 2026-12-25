@@ -1,1 +1,1 @@
-{ "mcpServers": { "bn-kapital": { "type": "http", "url": "https://kapital.biznimerik.com/api/v1/mcp" } } }
+{ "mcpServers": { "bn-kapital": { "type": "http", "url": "https://ia.biznimerik.com/mcp" } } }
