@@ -5,7 +5,7 @@ description: End-of-day check of a BN Kapital business. Use for "fèmen jounen a
 
 # Fen jounen
 
-1. Call `day_summary` and `list_transactions` with since = today, all pages. Leave out reversals and what they cancel.
+1. Call `day_summary` and `list_transactions` with since = today, all pages. Add `notebooks_money` of the summary: the notebooks (shop accounts, store credit, rent...) are not in list_transactions. In store credit a charge is a sale without cash, not money in. Leave out reversals and what they cancel.
 2. Give, per currency: money in, money out, difference, number of operations.
 3. Ask the owner how much cash is in hand, then show the gap. A gap is a fact to look at, never an accusation.
 4. Point out what deserves a look: the same amount twice for one person within minutes, an unusually large operation, an operation still waiting for approval.
