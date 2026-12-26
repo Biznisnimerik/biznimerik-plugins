@@ -1,6 +1,6 @@
 # BizNimerik plugins
 
-BN Kapital inside your AI assistant. Read only: it looks and advises, you record the money in the app.
+BN Kapital inside your AI assistant. It looks, advises and prepares; you approve in the app before anything is recorded.
 
 - **Any assistant that accepts a custom connector (MCP)**: add `https://ia.biznimerik.com/mcp`, then sign in.
 - **Claude Code**: `/plugin marketplace add Biznisnimerik/biznimerik-plugins`, then `/plugin install bn-kapital@biznimerik-apps`.

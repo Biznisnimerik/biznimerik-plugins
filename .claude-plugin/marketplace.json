@@ -2,5 +2,5 @@
   "name": "biznimerik-apps",
   "owner": { "name": "BizNimerik", "url": "https://biznimerik.com" },
   "metadata": { "description": "BizNimerik apps inside your AI assistant" },
-  "plugins": [{ "name": "bn-kapital", "source": "./plugins/bn-kapital", "description": "Read your BN Kapital business and learn how to use the app. Read only." }]
+  "plugins": [{ "name": "bn-kapital", "source": "./plugins/bn-kapital", "description": "Read your BN Kapital business, prepare operations that you approve in the app, and learn how to use it." }]
 }
